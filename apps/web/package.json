@@ -1,0 +1,8 @@
+{
+  "name": "nexus-search-web",
+  "version": "1.0.0",
+  "description": "Premium Search Engine UI",
+  "scripts": {
+    "dev": "npx serve ."
+  }
+}
